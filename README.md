@@ -125,6 +125,7 @@ Skills for creating, scheduling, and analyzing content.
 - **[BlogBurst](https://clawskills.sh/skills/shensi8312-blogburst)** - Turns any article into 10+ ready-to-publish social media posts across X, Bluesky, Telegram, and Discord in seconds, managing the full content-to-social pipeline. `openclaw`
 - **[Meta Tags Optimizer](https://clawskills.sh/skills/aaron-he-zhu-meta-tags-optimizer)** - Generates optimized title tags, meta descriptions, Open Graph tags, and Twitter cards with CTR-focused A/B test variations to improve search visibility and social sharing. `openclaw`
 - **[AEO Content Free](https://clawskills.sh/skills/psyduckler-aeo-content-free)** - Creates content optimized to get cited by AI assistants like ChatGPT, Gemini, and Perplexity, researching competitors and coverage gaps to boost your brand's AI search visibility. `openclaw`
+- **[Claude Marketing](https://github.com/thatrebeccarae/claude-marketing)** - A full marketing department for Claude Code with 56 skills covering Klaviyo, Shopify, GA4, Looker Studio, and paid media, letting a business owner audit, optimize, and report on their marketing in natural language. `openclaw`
 
 ## Operations & Admin
 
