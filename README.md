@@ -115,6 +115,7 @@ Skills for prospecting, qualifying leads, and managing your pipeline.
 - **[Business Development](https://clawskills.sh/skills/oyi77-business-development)** - Provides frameworks and templates for the entire business development lifecycle including partner qualification scoring, outreach sequencing, competitor analysis, and proposal generation. `openclaw`
 - **[Cold Outreach Sequence](https://github.com/BrianRWagner/ai-marketing-claude-code-skills/tree/main/cold-outreach-sequence)** - Builds personalized multi-touch outreach sequences for LinkedIn and email with tiered personalization based on prospect research, covering connection requests through break-up messages with pipeline tracking. `openclaw`
 - **[Cold Outreach](https://clawskills.sh/skills/staybased-cold-outreach)** - Generates high-converting cold outreach copy for email, SMS, and LinkedIn DM using proven sales frameworks from Hormozi's methodology and analysis of over 100,000 campaigns. `openclaw`
+- **[Leadsets GTM Skills](https://github.com/leadsets/leadsets-skills)** - Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. `openclaw`
 
 ## Content & Marketing
 
